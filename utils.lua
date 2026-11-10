@@ -92,7 +92,7 @@ function Layout_bind(bind_table)
     end
 end
 
-local MAX_ZOOM = 3
+local MAX_ZOOM = 5
 local MIN_ZOOM = 1
 
 function Zoom(offset)

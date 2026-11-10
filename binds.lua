@@ -59,14 +59,8 @@ hl.gesture({
     action = "cursor_zoom",
     mode = "live"
 })
-hl.bind("SUPER + mouse_up", function()
-    Zoom(0.5)
-end, { repeating = true }
-)
-hl.bind("SUPER + mouse_down", function()
-    Zoom(-0.5)
-end, { repeating = true }
-)
+hl.bind("SUPER + mouse:276", function() Zoom(0.5) end)
+hl.bind("SUPER + mouse:275", function() Zoom(-0.5) end)
 
 -- Wallpaper keybinds
 hl.bind("SUPER + SHIFT + W", hl.dsp.exec_cmd("quickshell -c hyprquickpaper -n"))
