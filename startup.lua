@@ -26,7 +26,6 @@ hl.on("hyprland.start", function()
     hl.exec_cmd("otd-daemon")
     hl.exec_cmd("hypridle")
     hl.exec_cmd("fcitx5")
-    hl.exec_cmd("libinput-gestures")
     hl.exec_cmd("wpctl set-volume -l 1.0")
     hl.exec_cmd(
         "pywalfox install --manifest-path ~/.mozilla/native-messaging-hosts \

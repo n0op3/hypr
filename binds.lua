@@ -98,6 +98,24 @@ hl.bind("SUPER + C", hl.dsp.window.center())
 -- Workspaces
 hl.bind("SUPER + R", hl.dsp.workspace.swap_monitors({ monitor1 = 0, monitor2 = 1 }))
 
+hl.gesture({
+    fingers = 3,
+    direction = "horizontal",
+    action = "workspace"
+})
+
+hl.gesture({
+    fingers = 3,
+    direction = "up",
+    action = hl.plugin.gloview.toggle
+})
+
+hl.gesture({
+    fingers = 3,
+    direction = "down",
+    action = hl.plugin.gloview.toggle
+})
+
 for i = 1, 10 do
     local bind = i
     if i == 10 then

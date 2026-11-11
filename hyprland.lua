@@ -3,6 +3,7 @@ require("state")
 Update_state()
 
 require("env")
+require("plugins")
 require("startup")
 require("workspace-rules")
 require("window-rules")
