@@ -82,12 +82,6 @@ hl.window_rule({
     no_initial_focus = true
 })
 
--- wine tray icons
-hl.window_rule({
-    match = { class = "^$", xwayland = true },
-    workspace = "special:hidden silent"
-})
-
 -- KDE Connect
 hl.window_rule({
     match = { class = "^(org.kde.kdeconnect.daemon)$" },
