@@ -35,6 +35,7 @@ for _, rule in ipairs(float_matches) do
 end
 hl.window_rule({ match = { class = "^(floating-big)$" }, float = true, center = true, size = { 980, 700 } })
 hl.window_rule({ match = { class = "^(steam_proton)$" }, float = true })
+hl.window_rule({ match = { class = "^(qalculate-gtk)$" }, float = true })
 hl.window_rule({
     match = { class = "^(xembedsniproxy)$" },
     opacity = "0.0 override 0.0 override",
