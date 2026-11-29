@@ -32,7 +32,7 @@ return {
         Terminal("clipse", "floating")
     end,
     screen_lock = "hyprlock -q",
-    app_launcher = hl.dsp.global("quickshell:launcher"),
+    app_launcher = hl.dsp.exec_cmd("killall rofi || rofi -show drun"),
     config_switcher =
     "killall rofi || rofi -show theme_switcher -modes \"theme_switcher:~/.config/rofi/scripts/config_switcher.sh\"",
     pywal_switcher =
