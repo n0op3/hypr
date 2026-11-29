@@ -10,10 +10,6 @@ local scripts_dir = home .. "/.config/hypr/scripts"
 local notify = "notify-send -h string:x-canonical-private-synchronous:hypr-cfg -u low"
 local bluelight_filter = "hyprsunset"
 
-function grimblast(args)
-    hl.exec_cmd("grimblast " .. args)
-end
-
 return {
     mod_key = mod_key,
     mod_key2 = mod_key2,
