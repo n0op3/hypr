@@ -69,7 +69,13 @@ hl.window_rule({
 })
 
 hl.window_rule({
-    name = "steam-popup-immediate",
+    name = "anime_game_launcher_rounding",
+    match = { class = "moe.launcher.an-anime-game-launcher" },
+    rounding = 16
+})
+
+hl.window_rule({
+    name = "steam_popup_immediate",
     match = { class = "^(steam)$" },
     immediate = true
 })
