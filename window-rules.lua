@@ -5,6 +5,7 @@ local float_matches = {
     { class = "^(com.saivert.pwvucontrol)$" },
     { class = "^(com.gabm.satty)$" },
     { class = "^(xdg-desktop-portal-gtk)$" },
+    { class = "^(moe.launcher.an-anime-game-launcher)$" },
     { title = "^(Save File)$" },
     { title = "^(File Operation Progress)$" },
     { title = "^(Confirm to replace files)$" },
