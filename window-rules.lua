@@ -76,6 +76,12 @@ hl.window_rule({
 })
 
 hl.window_rule({
+    name = "silver_palace_rounding",
+    match = { title = "Silver Palace", class = "steam_app_0" },
+    rounding = 16
+})
+
+hl.window_rule({
     name = "steam_popup_immediate",
     match = { class = "^(steam)$" },
     immediate = true
