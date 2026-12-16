@@ -7,13 +7,13 @@ local path = os.getenv("PATH") or ""
 hl.env("TERMINAL", "$terminal")
 
 -- QT
-hl.env("QT_QPA_PLATFORMTHEME", "qt6ct")
+hl.env("QT_QPA_PLATFORMTHEME", "xdgdesktopportal")
 hl.env("QT_WAYLAND_DISABLE_WINDOWDECORATION", "1")
 hl.env("QT_AUTO_SCREEN_SCALE_FACTOR", "1")
 
 -- GTK
 hl.env("GDK_BACKEND", "wayland,x11")
-hl.env("GTK_USE_PORTAL", "0")
+hl.env("GTK_USE_PORTAL", "1")
 
 -- fcitx
 hl.env("GTK_IM_MODULE", "")
