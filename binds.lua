@@ -104,18 +104,6 @@ hl.gesture({
     action = "workspace"
 })
 
-hl.gesture({
-    fingers = 3,
-    direction = "up",
-    action = hl.plugin.gloview.toggle
-})
-
-hl.gesture({
-    fingers = 3,
-    direction = "down",
-    action = hl.plugin.gloview.toggle
-})
-
 for i = 1, 10 do
     local bind = i
     if i == 10 then
