@@ -23,7 +23,8 @@ local float_matches = {
     { class = "^(org.kde.polkit-kde-authentication-agent-1)$" },
     { title = "^(Select what to share)$" },
     { class = "^(blueman-manager)$" },
-    { class = "^(blender)$",                                  float = true },
+    { class = "^(blender)$", },
+    { class = "^(wifitui)$" },
     {
         initial_title = "^(Search Actions)$",
         initial_class = "^(gimp)$"
